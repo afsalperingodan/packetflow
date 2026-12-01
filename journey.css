@@ -1,0 +1,59 @@
+/* PacketFlow — journey of a "Hi" (landing) */
+.journey{max-width:1120px;margin:72px auto 0;padding:0 24px;text-align:left}
+.jhead{text-align:center;margin-bottom:26px}
+.jeye{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.jhead h2{font-size:clamp(30px,5vw,54px);letter-spacing:-.04em;line-height:1.05;font-weight:600;margin:10px 0 8px}
+.jhead p{color:var(--muted);font-weight:300;max-width:560px;margin:auto}
+.jcard{border:1px solid var(--line);border-radius:28px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(10px);padding:18px 18px 20px;box-shadow:var(--shadow)}
+.jscroll{overflow-x:auto;border-radius:20px}
+#jsvg{display:block;width:100%;min-width:720px;height:auto;border-radius:20px;background:radial-gradient(900px 260px at 50% 0,color-mix(in srgb,var(--text) 5%,transparent),transparent 70%)}
+
+/* scene */
+.jstrata{stroke:var(--line);stroke-dasharray:2 7}
+.jsurf{stroke:var(--line2);stroke-width:1.4}
+.jct{font:600 10.5px var(--mono);letter-spacing:.16em;fill:var(--dim)}.jct.small{font-size:9px;letter-spacing:.14em;opacity:.8}
+.jl{font:500 11px var(--mono);fill:var(--muted);letter-spacing:.02em}
+.jl.halo{paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round}
+.jwl{fill:none;stroke:var(--res);stroke-opacity:.55;stroke-width:1.4}.jwl.faint{stroke-opacity:.22}
+.jwave{animation:jw 4s linear infinite}@keyframes jw{to{transform:translateX(40px)}}
+.jcab{fill:none;stroke:var(--line2);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.jcab.pulse{stroke:var(--text);stroke-width:2.6;stroke-dasharray:4 14;opacity:0;transition:opacity .4s}
+.jcab.pulse.on{opacity:1;animation:jflow .9s linear infinite;filter:drop-shadow(0 0 5px var(--text))}
+@keyframes jflow{to{stroke-dashoffset:-18}}
+.jrep{fill:var(--card);stroke:var(--ctl);stroke-width:1.5}
+.jbody{fill:var(--card2);stroke:var(--line2);stroke-width:1.4;transition:.4s}
+.jscreen{fill:color-mix(in srgb,var(--text) 6%,transparent)}
+.jdot{fill:var(--dim)}.jrack{stroke:var(--line2);stroke-width:1.2}
+.jline{fill:none;stroke:var(--muted);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.jant{fill:var(--accent)}
+.jnode.on .jbody{stroke:var(--text);fill:color-mix(in srgb,var(--text) 10%,var(--card2));filter:drop-shadow(0 0 10px color-mix(in srgb,var(--text) 40%,transparent))}
+.jnode.on .jline{stroke:var(--text)}.jnode.on .jl{fill:var(--text)}
+.jnode.on .jant{filter:drop-shadow(0 0 8px var(--accent))}
+.jradio{opacity:0;transition:opacity .3s}.jradio.on{opacity:1}
+.jring{fill:none;stroke:var(--res);stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:jr 1.7s ease-out infinite}
+@keyframes jr{from{transform:scale(.5);opacity:.9}to{transform:scale(5.2);opacity:0}}
+.jbub{transition:opacity .5s}.jbubr{fill:var(--res);fill-opacity:.9}.jbubr.in{fill:var(--card);stroke:var(--res);stroke-width:1.5}
+.jbt{font:700 13px var(--font);fill:#04111a;text-anchor:middle}.jbubr.in~.jbt{fill:var(--text)}
+.jtick{font:700 12px var(--font);fill:var(--res);text-anchor:middle}
+.jlock{transition:opacity .4s}.jlk{fill:var(--ctl)}.jlk.o{fill:none;stroke:var(--ctl);stroke-width:1.8}
+.jpkt .jcore{fill:#fff;filter:drop-shadow(0 0 8px #fff)}.jpkt .jhalo{fill:var(--res);opacity:.22;animation:jh 1.2s ease-in-out infinite}
+@keyframes jh{50%{transform:scale(1.5);opacity:.08}}
+
+/* below the scene */
+.jmeta{display:flex;gap:16px;align-items:center;margin:14px 4px 0;flex-wrap:wrap}
+.jclock{flex:none;font:800 30px/1 var(--dot);letter-spacing:.02em;min-width:150px}.jclock small{font:11px var(--mono);color:var(--muted);letter-spacing:.04em}
+.jstrip{display:flex;align-items:center;gap:12px;flex:1;min-width:260px}
+.jstriptag{flex:none;font:600 10.5px var(--mono);letter-spacing:.14em;color:var(--muted);border:1px solid var(--line2);border-radius:99px;padding:4px 10px}
+.jsegs{display:flex;gap:3px;flex:1;min-width:0}
+.jseg{min-width:34px;height:34px;border-radius:8px;display:grid;place-items:center;border:1px solid var(--c);background:color-mix(in srgb,var(--c) 18%,transparent);animation:jseg .6s var(--ease) both;transform-origin:left}
+.jseg b{font:600 10.5px var(--mono);color:var(--text);white-space:nowrap;padding:0 4px}
+@keyframes jseg{from{opacity:0;transform:scaleX(.2)}}
+.jcard .caption{margin:14px 0 0;min-height:112px}
+.jlinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.jlinks a{font:500 12px var(--mono);letter-spacing:.04em;color:var(--text);text-decoration:none;border:1px solid var(--line2);border-radius:99px;padding:4px 12px;transition:.2s var(--ease)}
+.jlinks a:hover{background:var(--text);color:var(--bg)}
+.jdots{display:flex;gap:6px;justify-content:center;margin:16px 0 4px;flex-wrap:wrap}
+.jdots button{width:26px;height:6px;border-radius:6px;border:0;background:var(--line2);transition:.35s var(--ease);padding:0}
+.jdots button:hover{background:var(--muted)}.jdots button.done{background:var(--text);opacity:.55}.jdots button.cur{background:var(--accent);width:44px;opacity:1}
+.jcard .controls{padding:12px 4px 0}
+@media (max-width:640px){.journey{padding:0 12px}.jclock{font-size:24px;min-width:0}.jcard{padding:12px}}

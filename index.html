@@ -10,7 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Doto:wght@500;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261128b">
+<link rel="stylesheet" href="style.css?v=20261201a">
+<link rel="stylesheet" href="journey.css?v=20261201a">
 </head>
 <body>
 <div class="bg" aria-hidden="true"></div>
@@ -50,10 +51,23 @@
       <div><b class="dot" id="statProto">0</b><span>protocols</span></div>
       <div><b class="dot" id="statSteps">0</b><span>animated steps</span></div>
     </div>
-    <div class="demo reveal" aria-hidden="true">
-      <span class="node-a"></span><span class="wire"><i></i><i></i><i></i></span><span class="node-b"></span>
-    </div>
   </div>
+  <section class="journey reveal" id="journey" aria-label="The journey of a message">
+    <div class="jhead"><span class="jeye">Follow one message</span><h2>The journey of a “Hi”</h2><p>From your phone to a friend’s phone in another country — every hop, every header.</p></div>
+    <div class="jcard">
+      <div class="jscroll"><svg id="jsvg" viewBox="0 95 1000 305" role="img" aria-label="Animated route of a message from one phone to another across the world"></svg></div>
+      <div class="jmeta"><div class="jclock" id="jclock">0 ms</div><div class="jstrip" id="jstrip"></div></div>
+      <div class="caption" id="jcap"></div>
+      <div class="jdots" id="jdots"></div>
+      <div class="controls">
+        <button class="btn solid" id="jplay">Play</button>
+        <button class="btn round" id="jprev" aria-label="Previous step">‹</button>
+        <button class="btn round" id="jnext" aria-label="Next step">›</button>
+        <div class="spacer"></div>
+        <div class="speed" id="jspeed"><button data-s="0.5">0.5×</button><button data-s="1" class="on">1×</button><button data-s="2">2×</button></div>
+      </div>
+    </div>
+  </section>
   <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
 </section>
 
@@ -116,16 +130,19 @@
 
     </div>
 
-    <footer class="foot">Built for learning — addresses come from documentation ranges (RFC 5737 / 1918) and flows are simplified.<br>
-      <kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> step · <kbd>R</kbd> reset · <kbd>/</kbd> search</footer>
   </main>
 </div>
+
+<footer class="foot pagefoot">Built for learning — addresses come from documentation ranges (RFC 5737 / 1918) and flows are simplified.<br>
+      <kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> step · <kbd>R</kbd> reset · <kbd>/</kbd> search</footer>
+
 
 <script src="data.js?v=20261128b"></script>
 <script src="data2.js?v=20261128b"></script>
 <script src="data3.js?v=20261128b"></script>
 <script src="site.js?v=20261128d"></script>
 <script src="board.js?v=20261128b"></script>
+<script src="journey.js?v=20261201c"></script>
 <script src="app.js?v=20261128b"></script>
 </body>
 </html>
