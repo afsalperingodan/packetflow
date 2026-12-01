@@ -57,3 +57,28 @@
 .jdots button:hover{background:var(--muted)}.jdots button.done{background:var(--text);opacity:.55}.jdots button.cur{background:var(--accent);width:44px;opacity:1}
 .jcard .controls{padding:12px 4px 0}
 @media (max-width:640px){.journey{padding:0 12px}.jclock{font-size:24px;min-width:0}.jcard{padding:12px}}
+
+/* ── "Go deeper" lab cards ── */
+.labs{max-width:1120px;margin:72px auto 0;padding:0 24px;text-align:left}
+.labgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+.lab{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;border:1px solid var(--line);border-radius:26px;background:color-mix(in srgb,var(--card) 88%,transparent);text-decoration:none;color:var(--text);transition:.35s var(--ease);overflow:hidden}
+.lab:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:var(--shadow)}
+.lab-ww{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.lab-ww::before{content:"";position:absolute;inset:-1px;border-radius:26px;background:radial-gradient(420px 160px at 20% 0,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%);pointer-events:none}
+.labviz{height:140px;margin:-4px -6px 4px;border-radius:18px;background:color-mix(in srgb,var(--text) 4%,transparent);overflow:hidden}
+.labviz svg{width:100%;height:100%;display:block}
+.lab h3{font:600 22px var(--font);letter-spacing:-.03em;text-transform:none;color:var(--text);margin:0}
+.lab p{color:var(--muted);font-weight:300;font-size:14.5px;flex:1}
+.labtags{display:flex;flex-wrap:wrap;gap:6px}.labtags i{font:500 10.5px var(--mono);font-style:normal;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:3px 9px}
+.labgo{font:500 12.5px var(--mono);letter-spacing:.04em;margin-top:6px;transition:.25s}.lab:hover .labgo{color:var(--accent);transform:translateX(4px)}
+.labnew{position:absolute;top:16px;right:16px;font:700 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:var(--accent);color:#fff;border-radius:99px;padding:3px 10px;animation:blink 2.2s infinite}
+.le{fill:color-mix(in srgb,var(--text) 10%,transparent);stroke:var(--line2)}.lo{fill:none;stroke:var(--line2);stroke-dasharray:3 6}
+.orb1{transform-origin:150px 190px;animation:lorb 7s linear infinite}.orb2{transform-origin:150px 190px;animation:lorb 14s linear infinite reverse}
+@keyframes lorb{to{transform:rotate(360deg)}}
+.ls{fill:var(--res);filter:drop-shadow(0 0 6px var(--res))}.ls.m{fill:var(--ctl);filter:drop-shadow(0 0 6px var(--ctl))}
+.lw{fill:none;stroke:var(--res);stroke-opacity:.5;stroke-dasharray:2 5}.lp{fill:#fff;filter:drop-shadow(0 0 6px #fff)}
+.la{fill:var(--accent)}.lr{fill:none;stroke:var(--text);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:lring 3s ease-out infinite}.lr.d2{animation-delay:1s}.lr.d3{animation-delay:2s}
+@keyframes lring{from{transform:scale(.5);opacity:.8}to{transform:scale(6);opacity:0}}
+.lb{fill:color-mix(in srgb,var(--text) 14%,transparent);stroke:var(--line2);animation:lbar 3.5s ease-in-out infinite}.lb.b1{animation-delay:0s}.lb.b2{animation-delay:.2s}.lb.b3{animation-delay:.4s}.lb.b4{animation-delay:.6s}.lb.b5{animation-delay:.8s}
+@keyframes lbar{0%,100%{fill:color-mix(in srgb,var(--text) 10%,transparent)}40%{fill:color-mix(in srgb,var(--accent) 55%,transparent)}}
+@media (max-width:900px){.labgrid{grid-template-columns:1fr}.labs{padding:0 12px}}
