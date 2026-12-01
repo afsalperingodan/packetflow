@@ -15,6 +15,7 @@ PacketFlow is a free, interactive networking learning platform that turns networ
 | **[Protocol Explorer](https://afsalperingodan.github.io/packetflow/)** | Explore 62 networking protocols across switching, wireless, transport, web, security, applications, routing, and tools. Watch animated packet flows, follow sequence diagrams, inspect packet details, and explore protocol headers. |
 | **[Layers & Headers](https://afsalperingodan.github.io/packetflow/layers.html)** | Learn the seven OSI layers, follow encapsulation and decapsulation, and inspect the fields inside Ethernet, 802.1Q, 802.11, ARP, IPv4, IPv6, ICMP, TCP, UDP, DNS, and CAPWAP headers. Includes an interactive quiz. |
 | **[Wireless Lab](https://afsalperingodan.github.io/packetflow/wireless.html)** | Explore Wi-Fi channels and generations, client association, AP join to a Catalyst 9800 WLC, roaming, WPA2/WPA3, 802.11 frame headers, air-to-wired encapsulation, and CSMA/CA. Includes practical guidance, a CLI cheat sheet, and an interactive quiz. |
+| **[Worldwire](https://afsalperingodan.github.io/packetflow/worldwire.html)** | Animated explainers of internet infrastructure: the journey of a "Hi", satellite orbits (LEO/MEO/GEO), how Starlink works, satellite handover, undersea cables (anatomy, laying, light in fibre, route map), backbone/IXP/CDN, a latency race and a quiz with leaderboard. |
 
 ### A suggested learning path
 
@@ -120,3 +121,5 @@ Some example IP addresses use documentation or private address ranges. Wireless 
 ---
 
 **Keep exploring. Follow the packet. Understand the network.**
+
+`worldwire.html` + `worldwire.css` + `worldwire.js` + `worldwire2.js` power the Worldwire page; `journey.js` / `journey.css` power the "Journey of a Hi" scene (landing page and Worldwire).
